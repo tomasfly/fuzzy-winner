@@ -1,0 +1,11 @@
+{
+  "name": "firecrawl-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ole headlines scraper with periodic updates and section ranking",
+  "type": "module",
+  "scripts": {
+    "scrape:ole": "node scripts/scrape_ole.js",
+    "scrape:ole:watch": "node scripts/scrape_ole.js --watch --interval 15"
+  }
+}
